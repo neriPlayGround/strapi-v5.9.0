@@ -79,7 +79,8 @@
     "test:unit:watch": "run test:unit --watch"
   },
   "resolutions": {
-    "@types/koa": "2.13.4"
+    "@types/koa": "2.13.4",
+    "@apollo/protobufjs": "1.2.8"
   },
   "devDependencies": {
     "@babel/core": "^7.20.12",
